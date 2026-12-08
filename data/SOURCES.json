@@ -1,0 +1,1530 @@
+{
+  "repository": "https://github.com/PerseusDL/canonical-greekLit",
+  "commit": "cc8a039fd0cecbf2d03738b8bf013f0335595303",
+  "license": {
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "noticeFile": "data/LICENSE-CC-BY-SA-4.0.md",
+    "sha256": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+    "attribution": "Perseus Digital Library, Tufts University",
+    "attributionUrl": "https://www.perseus.tufts.edu/"
+  },
+  "texts": [
+    {
+      "id": "Iliad",
+      "file": "packages/homer/sources/iliad.xml",
+      "sha256": "c7a32fdf9b67bbb5a19a7802a508392a14cf6c022bf0fc417260ab2a9322ae71",
+      "upstreamPath": "data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml",
+      "upstreamUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml",
+      "editors": [
+        "David B. Monro",
+        "Thomas W. Allen"
+      ],
+      "title": "Ἰλιάς",
+      "language": "grc",
+      "books": 24,
+      "lineCount": 15687,
+      "verseCounts": [
+        611,
+        877,
+        461,
+        544,
+        909,
+        529,
+        482,
+        565,
+        709,
+        579,
+        847,
+        471,
+        837,
+        521,
+        746,
+        867,
+        761,
+        617,
+        424,
+        503,
+        611,
+        515,
+        897,
+        804
+      ],
+      "maximumLineNumbers": [
+        611,
+        877,
+        461,
+        544,
+        909,
+        529,
+        482,
+        565,
+        713,
+        579,
+        848,
+        471,
+        837,
+        522,
+        746,
+        867,
+        761,
+        617,
+        424,
+        503,
+        611,
+        515,
+        897,
+        804
+      ],
+      "editorialNotes": [
+        {
+          "book": "general",
+          "text": "Basic SGML tagging by Lauren Burka and Chiara Thayer."
+        },
+        {
+          "book": "9",
+          "text": "This edition omits lines 458-461."
+        }
+      ],
+      "deletedLines": [
+        {
+          "book": "8",
+          "line": "548"
+        },
+        {
+          "book": "8",
+          "line": "550"
+        },
+        {
+          "book": "8",
+          "line": "551"
+        },
+        {
+          "book": "8",
+          "line": "552"
+        }
+      ]
+    },
+    {
+      "id": "Odyssey",
+      "file": "packages/homer/sources/odyssey.xml",
+      "sha256": "d8f2993e6a8241ab2a342c28c58ccfd21becfcc05d3fcb184536416929ad3343",
+      "upstreamPath": "data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+      "upstreamUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+      "editors": [
+        "Augustus Taber Murray",
+        "A. T. Murray"
+      ],
+      "title": "Ὀδύσσεια",
+      "language": "grc",
+      "books": 24,
+      "lineCount": 12107,
+      "verseCounts": [
+        444,
+        434,
+        497,
+        847,
+        493,
+        331,
+        347,
+        586,
+        566,
+        573,
+        640,
+        453,
+        440,
+        533,
+        557,
+        480,
+        606,
+        428,
+        604,
+        394,
+        434,
+        501,
+        371,
+        548
+      ],
+      "maximumLineNumbers": [
+        444,
+        434,
+        497,
+        847,
+        493,
+        331,
+        347,
+        586,
+        566,
+        574,
+        640,
+        453,
+        440,
+        533,
+        557,
+        481,
+        606,
+        428,
+        604,
+        394,
+        434,
+        501,
+        372,
+        548
+      ],
+      "editorialNotes": [
+        {
+          "book": "general",
+          "text": "Text scanned at U. Chicago in 1989. Basic SGML tagging by Lauren Burka and Chiara Thayer."
+        }
+      ],
+      "deletedLines": []
+    },
+    {
+      "id": "Hymns",
+      "title": "Homeric Hymns",
+      "language": "grc",
+      "editors": [
+        "Hugh G. Evelyn-White"
+      ],
+      "edition": "Hesiod, the Homeric Hymns and Homerica (1914), London: William Heinemann; New York: Macmillan",
+      "books": 33,
+      "divisionSubtype": "hymn",
+      "lineCount": 2342,
+      "verseCounts": [
+        21,
+        498,
+        552,
+        586,
+        293,
+        21,
+        59,
+        17,
+        9,
+        6,
+        5,
+        5,
+        3,
+        6,
+        9,
+        5,
+        5,
+        12,
+        49,
+        8,
+        5,
+        7,
+        4,
+        5,
+        7,
+        13,
+        22,
+        18,
+        14,
+        19,
+        20,
+        20,
+        19
+      ],
+      "sourceFiles": [
+        {
+          "traditionalNumber": 1,
+          "id": "urn:cts:greekLit:tlg0013.tlg001.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-001.xml",
+          "sha256": "4b99086965043fc464704f5aaec5c03823f8097fb2c5e10f1cceeba603826f33",
+          "upstreamPath": "data/tlg0013/tlg001/tlg0013.tlg001.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg001/tlg0013.tlg001.perseus-grc2.xml",
+          "title": "Hymn 1 To Dionysus",
+          "greekTitles": [
+            "Εἲς Διώνυσον"
+          ],
+          "displayTitle": "Εἲς Διώνυσον",
+          "titleStatus": "source heading",
+          "sourceLines": 21,
+          "maximumLineNumber": 21,
+          "firstLine": "1",
+          "lastLine": "21",
+          "editorial": [
+            {
+              "line": "1",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "10",
+              "kind": "gap",
+              "reason": "lost"
+            }
+          ],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": false
+          },
+          "completenessNote": "Hymn 1 follows the fragmentary 1914 edition (21 lines). Its source marks losses before lines 1 and 10. The later-published P.Gen. inv. 432r fragment is not included: a complete reuse-cleared diplomatic transcription has not been verified."
+        },
+        {
+          "traditionalNumber": 2,
+          "id": "urn:cts:greekLit:tlg0013.tlg002.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-002.xml",
+          "sha256": "5b43f3088061634e8ccfa22bad631f4d430afe0d5b60ce0251ccde084ed05292",
+          "upstreamPath": "data/tlg0013/tlg002/tlg0013.tlg002.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg002/tlg0013.tlg002.perseus-grc2.xml",
+          "title": "Hymn 2 To Demeter",
+          "greekTitles": [
+            "Εἲς Δημήτραν"
+          ],
+          "displayTitle": "Εἲς Δημήτραν",
+          "titleStatus": "source heading",
+          "sourceLines": 498,
+          "maximumLineNumber": 495,
+          "firstLine": "1",
+          "lastLine": "495",
+          "editorial": [
+            {
+              "line": "38",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "137a",
+              "kind": "supplied",
+              "text": "τοῦτο δέ μοι σαφέως ὑποθήκατε, ὄφρα πύθωμαι,",
+              "reason": "lost"
+            },
+            {
+              "line": "212",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "236",
+              "kind": "supplied",
+              "text": "γάλα μητρὸς",
+              "reason": "lost"
+            },
+            {
+              "line": "236a",
+              "kind": "supplied",
+              "text": "ἠματίη μὲν γὰρ καλλιστέφανος",
+              "reason": "lost"
+            },
+            {
+              "line": "345",
+              "kind": "supplied",
+              "text": "δεινὴν",
+              "reason": "lost"
+            },
+            {
+              "line": "387",
+              "kind": "supplied",
+              "text": "ωθεν ἐπεὶ ἴδεν ὄμματα καλὰ",
+              "reason": "lost"
+            },
+            {
+              "line": "388",
+              "kind": "supplied",
+              "text": "ἄρʼ ἥ γʼ ὄχεα προλιποῦσα καὶ ἵππους",
+              "reason": "lost"
+            },
+            {
+              "line": "389",
+              "kind": "supplied",
+              "text": "ν, δειρῇ δέ οἱ ἔμπεσε ἀμφιχυθεῖσα·",
+              "reason": "lost"
+            },
+            {
+              "line": "390",
+              "kind": "supplied",
+              "text": "φίλην ἔτι παῖδα ἑῇς μετὰ χερσὶν ἐχούσῃ",
+              "reason": "lost"
+            },
+            {
+              "line": "391",
+              "kind": "supplied",
+              "text": "ἶψα δόλον θυμός τινʼ ὀίσατο, τρέσσε δʼ ἄρʼ αἰνῶς",
+              "reason": "lost"
+            },
+            {
+              "line": "392",
+              "kind": "supplied",
+              "text": "ένη φιλότητος, ἄφαρ δʼ ἐρεείνετο μύθῳ·",
+              "reason": "lost"
+            },
+            {
+              "line": "393",
+              "kind": "supplied",
+              "text": "ύ γε πάσσαο νέρθεν ἐοῦσα",
+              "reason": "lost"
+            },
+            {
+              "line": "394",
+              "kind": "supplied",
+              "text": "ὴ κεῦθʼ, ἵνα εἴδομεν ἄμφω·",
+              "reason": "lost"
+            },
+            {
+              "line": "395",
+              "kind": "supplied",
+              "text": "αρὰ στυγεροῦ Ἀίδαο",
+              "reason": "lost"
+            },
+            {
+              "line": "396",
+              "kind": "supplied",
+              "text": "αινεφέϊ Κρονίωνι",
+              "reason": "lost"
+            },
+            {
+              "line": "397",
+              "kind": "supplied",
+              "text": "ένη ἀθανάτοι",
+              "reason": "lost"
+            },
+            {
+              "line": "398",
+              "kind": "supplied",
+              "text": "ὸ κεύθεσι γαίης",
+              "reason": "lost"
+            },
+            {
+              "line": "399",
+              "kind": "supplied",
+              "text": "ος εἰς ἐνιαυτόν,",
+              "reason": "lost"
+            },
+            {
+              "line": "400",
+              "kind": "supplied",
+              "text": "ἄλλοις ἀθανά",
+              "reason": "lost"
+            },
+            {
+              "line": "401",
+              "kind": "supplied",
+              "text": "σιν",
+              "reason": "lost"
+            },
+            {
+              "line": "401",
+              "kind": "supplied",
+              "text": "ῖσι",
+              "reason": "lost"
+            },
+            {
+              "line": "403a",
+              "kind": "supplied",
+              "text": "εἶπε δὲ πῶς σʼ ἥρπαξεν ὑπὸ ζόφον ἠερόεντα",
+              "reason": "lost"
+            },
+            {
+              "line": "462",
+              "kind": "supplied",
+              "text": "δωσέμεν, ἅς κʼ ἐθέλῃσθα",
+              "reason": "lost"
+            },
+            {
+              "line": "463",
+              "kind": "supplied",
+              "text": "νεῦσε δέ σοι κούρην ἔτεος π",
+              "reason": "lost"
+            },
+            {
+              "line": "464",
+              "kind": "supplied",
+              "text": "τὴν τριτάτην μὲν μοῖραν ὑπὸ ζόφον ἠ",
+              "reason": "lost"
+            },
+            {
+              "line": "465",
+              "kind": "supplied",
+              "text": "τὰς δὲ δύω παρὰ σοί τε καὶ ἄλλοις",
+              "reason": "lost"
+            },
+            {
+              "line": "466",
+              "kind": "supplied",
+              "text": "ὣς ἄρʼ ἔφη τελέ",
+              "reason": "lost"
+            },
+            {
+              "line": "467",
+              "kind": "supplied",
+              "text": "ἀλλʼ ἴθι, τέκνον",
+              "reason": "lost"
+            },
+            {
+              "line": "468",
+              "kind": "supplied",
+              "text": "ζηχὲς μεν",
+              "reason": "lost"
+            },
+            {
+              "line": "469",
+              "kind": "supplied",
+              "text": "ἶψα δὲ κα",
+              "reason": "lost"
+            }
+          ],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 3,
+          "id": "urn:cts:greekLit:tlg0013.tlg003.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-003.xml",
+          "sha256": "21e70ba200ddc1314cb3b5a04eafd03cc1d613890a559f286a7efe690eeb7fe6",
+          "upstreamPath": "data/tlg0013/tlg003/tlg0013.tlg003.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg003/tlg0013.tlg003.perseus-grc2.xml",
+          "title": "Hymn 3 To Apollo",
+          "greekTitles": [
+            "Εἲς Ἀπόλλωνα [Δήλιον]",
+            "[Εἲς Ἀπόλλωνα Πύθιον]"
+          ],
+          "displayTitle": "Εἲς Ἀπόλλωνα [Δήλιον] / [Εἲς Ἀπόλλωνα Πύθιον]",
+          "titleStatus": "source heading",
+          "sourceLines": 552,
+          "maximumLineNumber": 546,
+          "firstLine": "1",
+          "lastLine": "546",
+          "editorial": [
+            {
+              "line": "81a",
+              "kind": "supplied",
+              "text": "τεύξασθαι νηούς τε καὶ ἄλσεα δενδρηένταAllen.",
+              "reason": "lost"
+            },
+            {
+              "line": "81a",
+              "kind": "note",
+              "text": "Allen."
+            },
+            {
+              "line": "136",
+              "kind": "surplus",
+              "text": "βεβρίθει, καθορῶσα Διὸς Λητοὺς τε γενέθλην,",
+              "reason": "intrusive"
+            },
+            {
+              "line": "137",
+              "kind": "surplus",
+              "text": "γηθοσύνῃ, ὅτι μιν θεὸς εἵλετο οἰκία θέσθαι",
+              "reason": "intrusive"
+            },
+            {
+              "line": "138",
+              "kind": "surplus",
+              "text": "νήσων ἠπείρου τε, φίλησε δὲ κηρόθι μᾶλλον.",
+              "reason": "intrusive"
+            },
+            {
+              "line": "138",
+              "kind": "note",
+              "text": "ll. 136-8 are instrusive, being alternative for l. 139. They are found in Π and the edition of Stephanus (in text), and in the margin of the ETL (with the note “in another copy these verses are also extant”). In D they are added by a second hand."
+            },
+            {
+              "line": "181",
+              "kind": "note",
+              "text": "περικλύστοιο appears in later printings. περικλύστης is found in 1914 edition. This was a silent edit calling into question the publication date of the original print source."
+            },
+            {
+              "line": "181",
+              "kind": "choice",
+              "text": "περικλύστοιο",
+              "original": "περικλύστης"
+            },
+            {
+              "line": "213",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "317a",
+              "kind": "supplied",
+              "text": "αἶσχος ἐμοὶ καὶ ὄνειδος ἐν οὐρανῷ ὅντε καὶ αὐτή",
+              "reason": "lost"
+            },
+            {
+              "line": "317a",
+              "kind": "note",
+              "text": "Suggested by Allen-Sikes to fill up the lacuna."
+            },
+            {
+              "line": "402a",
+              "kind": "supplied",
+              "text": "ἐκβάλλειν δʼ ἔθελον δελφῖνʼ· ὁ δὲ νῆα μέλαιναν",
+              "reason": "lost"
+            },
+            {
+              "line": "402a",
+              "kind": "note",
+              "text": "Allen-Sikes’s supplement."
+            },
+            {
+              "line": "539a",
+              "kind": "supplied",
+              "text": "δείκνυσθε θνητοῖσι· σὺ δὲ φρεσὶ δέξο θέμιστα.",
+              "reason": "lost"
+            },
+            {
+              "line": "539b",
+              "kind": "supplied",
+              "text": "εἰ δέ τις ἀφραδίῃς οὐ πείσεται,  ἀλλʼ ἀλογήσει",
+              "reason": "lost"
+            },
+            {
+              "line": "539b",
+              "kind": "note",
+              "text": "Allen suggests these two lines to fill the lacuna."
+            }
+          ],
+          "sections": [
+            {
+              "n": null,
+              "heading": "Εἲς Ἀπόλλωνα [Δήλιον]",
+              "firstLine": "1"
+            },
+            {
+              "n": null,
+              "heading": "[Εἲς Ἀπόλλωνα Πύθιον]",
+              "firstLine": "179"
+            }
+          ],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 4,
+          "id": "urn:cts:greekLit:tlg0013.tlg004.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-004.xml",
+          "sha256": "a381f8dee65a915c98b8ebe8a62939939119aea1fdaeaac9211d4087e7be2b9a",
+          "upstreamPath": "data/tlg0013/tlg004/tlg0013.tlg004.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg004/tlg0013.tlg004.perseus-grc2.xml",
+          "title": "Hymn 4 To Hermes",
+          "greekTitles": [
+            "Εἲς Ἑρμῆν"
+          ],
+          "displayTitle": "Εἲς Ἑρμῆν",
+          "titleStatus": "source heading",
+          "sourceLines": 586,
+          "maximumLineNumber": 580,
+          "firstLine": "1",
+          "lastLine": "580",
+          "editorial": [
+            {
+              "line": "91a",
+              "kind": "supplied",
+              "text": "εἴ κε πίθῃ, μάλα περ μεμνημένος ἐν φρεσὶ σῇσι",
+              "reason": "lost"
+            },
+            {
+              "line": "110",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "316",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "409a",
+              "kind": "supplied",
+              "text": "ἐνδῆσαι μεμαὼς Ἑρμῆν κρατεραῖσι λύγοισι.",
+              "reason": "lost"
+            },
+            {
+              "line": "409b",
+              "kind": "supplied",
+              "text": "τὸν δʼ οὐκ ἴσχανε δεσμά, λύγοι δʼ ἀπὸ τηλόσε πῖπτον",
+              "reason": "lost"
+            },
+            {
+              "line": "416",
+              "kind": "gap",
+              "reason": "lost"
+            },
+            {
+              "line": "526a",
+              "kind": "supplied",
+              "text": "αἰετὸν ἧκε πατήρ· ὁ δʼ ἐπώμοσεν· ἦ σε μάλʼ οἶον",
+              "reason": "lost"
+            },
+            {
+              "line": "568a",
+              "kind": "supplied",
+              "text": "ὡς ἔφατʼ· οὐρανόθεν δὲ πατὴρ Ζεὺς αὐτὸς ἔπεσσι",
+              "reason": "lost"
+            },
+            {
+              "line": "568b",
+              "kind": "supplied",
+              "text": "θῆκε τέλος· πᾶσιν δʼ ἄρʼ ὅ γʼ οἰωνοῖσι κέλευσεν",
+              "reason": "lost"
+            }
+          ],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 5,
+          "id": "urn:cts:greekLit:tlg0013.tlg005.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-005.xml",
+          "sha256": "542d2678d4d96877698ee3d9cf72ae0d7f342dc6e3e9b58fce1dd8b7b5fc11b0",
+          "upstreamPath": "data/tlg0013/tlg005/tlg0013.tlg005.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg005/tlg0013.tlg005.perseus-grc2.xml",
+          "title": "Hymn 5 To Aphrodite",
+          "greekTitles": [
+            "Εἲς Ἀφροδίτην"
+          ],
+          "displayTitle": "Εἲς Ἀφροδίτην",
+          "titleStatus": "source heading",
+          "sourceLines": 293,
+          "maximumLineNumber": 293,
+          "firstLine": "1",
+          "lastLine": "293",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 6,
+          "id": "urn:cts:greekLit:tlg0013.tlg006.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-006.xml",
+          "sha256": "79401c62a15daf3eed620ac924499701cc5f7324ec17651829e7cb7904762205",
+          "upstreamPath": "data/tlg0013/tlg006/tlg0013.tlg006.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg006/tlg0013.tlg006.perseus-grc2.xml",
+          "title": "Hymn 6 To Aphrodite",
+          "greekTitles": [
+            "Εἲς Ἀφροδίτην"
+          ],
+          "displayTitle": "Εἲς Ἀφροδίτην",
+          "titleStatus": "source heading",
+          "sourceLines": 21,
+          "maximumLineNumber": 21,
+          "firstLine": "1",
+          "lastLine": "21",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 7,
+          "id": "urn:cts:greekLit:tlg0013.tlg007.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-007.xml",
+          "sha256": "7a0ca2c08db55e74b9d22ad068be374291d4bde53cf73474d310ff5021842fad",
+          "upstreamPath": "data/tlg0013/tlg007/tlg0013.tlg007.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg007/tlg0013.tlg007.perseus-grc2.xml",
+          "title": "Hymn 7 To Dionysus",
+          "greekTitles": [
+            "Εἲς Διώνυσον"
+          ],
+          "displayTitle": "Εἲς Διώνυσον",
+          "titleStatus": "source heading",
+          "sourceLines": 59,
+          "maximumLineNumber": 59,
+          "firstLine": "1",
+          "lastLine": "59",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 8,
+          "id": "urn:cts:greekLit:tlg0013.tlg008.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-008.xml",
+          "sha256": "011b8d1cfce89cda851b640262fdf0b9ffb4a6e4734918ae9c49cb5fa6ba765d",
+          "upstreamPath": "data/tlg0013/tlg008/tlg0013.tlg008.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg008/tlg0013.tlg008.perseus-grc2.xml",
+          "title": "Hymn 8 To Ares",
+          "greekTitles": [
+            "Εἲς Ἄρεα"
+          ],
+          "displayTitle": "Εἲς Ἄρεα",
+          "titleStatus": "source heading",
+          "sourceLines": 17,
+          "maximumLineNumber": 17,
+          "firstLine": "1",
+          "lastLine": "17",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 9,
+          "id": "urn:cts:greekLit:tlg0013.tlg009.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-009.xml",
+          "sha256": "039c6058c13b04d5a537877fcf20f5b0a1f3f01ef3c8fd4ec17752134d3cbf22",
+          "upstreamPath": "data/tlg0013/tlg009/tlg0013.tlg009.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg009/tlg0013.tlg009.perseus-grc2.xml",
+          "title": "Hymn 9 To Artemis",
+          "greekTitles": [
+            "Εἲς Ἄρτεμιν"
+          ],
+          "displayTitle": "Εἲς Ἄρτεμιν",
+          "titleStatus": "source heading",
+          "sourceLines": 9,
+          "maximumLineNumber": 9,
+          "firstLine": "1",
+          "lastLine": "9",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 10,
+          "id": "urn:cts:greekLit:tlg0013.tlg010.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-010.xml",
+          "sha256": "bc979a9f989611e0f66e7ae97ff573171515e222002956549d611755901a7e76",
+          "upstreamPath": "data/tlg0013/tlg010/tlg0013.tlg010.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg010/tlg0013.tlg010.perseus-grc2.xml",
+          "title": "Hymn 10 To Aphrodite",
+          "greekTitles": [
+            "Εἲς Ἀφροδίτην"
+          ],
+          "displayTitle": "Εἲς Ἀφροδίτην",
+          "titleStatus": "source heading",
+          "sourceLines": 6,
+          "maximumLineNumber": 6,
+          "firstLine": "1",
+          "lastLine": "6",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 11,
+          "id": "urn:cts:greekLit:tlg0013.tlg011.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-011.xml",
+          "sha256": "57efd9ace2bdec24be0ebfd7da611b1a2b113ce93da4d758e57e6e48020ed424",
+          "upstreamPath": "data/tlg0013/tlg011/tlg0013.tlg011.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg011/tlg0013.tlg011.perseus-grc2.xml",
+          "title": "Hymn 11 To Athena",
+          "greekTitles": [
+            "Εἲς Ἀθήναν"
+          ],
+          "displayTitle": "Εἲς Ἀθήναν",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 12,
+          "id": "urn:cts:greekLit:tlg0013.tlg012.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-012.xml",
+          "sha256": "a1d752a281904787993c3b5efd4d5f1386c69696542467a648fd517204aea6c2",
+          "upstreamPath": "data/tlg0013/tlg012/tlg0013.tlg012.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg012/tlg0013.tlg012.perseus-grc2.xml",
+          "title": "Hymn 12 To Hera",
+          "greekTitles": [
+            "Εἲς Ἥραν"
+          ],
+          "displayTitle": "Εἲς Ἥραν",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 13,
+          "id": "urn:cts:greekLit:tlg0013.tlg013.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-013.xml",
+          "sha256": "c1c3535adb53cb1f609738e1148ab5dd30a69564f65b966ca191864213400941",
+          "upstreamPath": "data/tlg0013/tlg013/tlg0013.tlg013.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg013/tlg0013.tlg013.perseus-grc2.xml",
+          "title": "Hymn 13 To Demeter",
+          "greekTitles": [],
+          "displayTitle": "Ὕμνος 13",
+          "titleStatus": "numbered fallback; no Greek heading in pinned TEI",
+          "sourceLines": 3,
+          "maximumLineNumber": 3,
+          "firstLine": "1",
+          "lastLine": "3",
+          "editorial": [
+            {
+              "line": "1",
+              "kind": "choice",
+              "text": "Δημήτρ’",
+              "original": "Δημήτηρ’"
+            }
+          ],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 14,
+          "id": "urn:cts:greekLit:tlg0013.tlg014.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-014.xml",
+          "sha256": "8e7703505654383a94584d1e8a116e5d98892c1355d7b6562f1ffd971b1057e2",
+          "upstreamPath": "data/tlg0013/tlg014/tlg0013.tlg014.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg014/tlg0013.tlg014.perseus-grc2.xml",
+          "title": "Hymn 14 to the Mother of the Gods",
+          "greekTitles": [
+            "Εἲς Μητέρα Θεῶν"
+          ],
+          "displayTitle": "Εἲς Μητέρα Θεῶν",
+          "titleStatus": "source heading",
+          "sourceLines": 6,
+          "maximumLineNumber": 6,
+          "firstLine": "1",
+          "lastLine": "6",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 15,
+          "id": "urn:cts:greekLit:tlg0013.tlg015.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-015.xml",
+          "sha256": "d98e9478a8526654f1373e95726b6960bffbbd94020d10b0da483fa7535ec52b",
+          "upstreamPath": "data/tlg0013/tlg015/tlg0013.tlg015.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg015/tlg0013.tlg015.perseus-grc2.xml",
+          "title": "Hymn 15 To Heracles the Lion-Hearted",
+          "greekTitles": [
+            "Εἲς Ἡρακλέα Λεοντόθυμον"
+          ],
+          "displayTitle": "Εἲς Ἡρακλέα Λεοντόθυμον",
+          "titleStatus": "source heading",
+          "sourceLines": 9,
+          "maximumLineNumber": 9,
+          "firstLine": "1",
+          "lastLine": "9",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 16,
+          "id": "urn:cts:greekLit:tlg0013.tlg016.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-016.xml",
+          "sha256": "eebcc22a6930e4d34dfd00590b7f274c440200c06e874cb91488279480a39543",
+          "upstreamPath": "data/tlg0013/tlg016/tlg0013.tlg016.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg016/tlg0013.tlg016.perseus-grc2.xml",
+          "title": "Hymn 16 To Asclepius",
+          "greekTitles": [
+            "Εἲς Ἀσκληπιόν"
+          ],
+          "displayTitle": "Εἲς Ἀσκληπιόν",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 17,
+          "id": "urn:cts:greekLit:tlg0013.tlg017.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-017.xml",
+          "sha256": "e888f3a8593a3a28c08869d73966003c6d9eaa2bd53bc9a9d3120be8ad87bd1f",
+          "upstreamPath": "data/tlg0013/tlg017/tlg0013.tlg017.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg017/tlg0013.tlg017.perseus-grc2.xml",
+          "title": "Hymn 17 To the Dioscuri",
+          "greekTitles": [
+            "Εἲς Διοσκούρους"
+          ],
+          "displayTitle": "Εἲς Διοσκούρους",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 18,
+          "id": "urn:cts:greekLit:tlg0013.tlg018.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-018.xml",
+          "sha256": "109c9e65ec20c8d24afef826fcc8f2ad22fa77b3b256c6861dc33505bd811c48",
+          "upstreamPath": "data/tlg0013/tlg018/tlg0013.tlg018.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg018/tlg0013.tlg018.perseus-grc2.xml",
+          "title": "Hymn 18 To Hermes",
+          "greekTitles": [
+            "Εἲς Ἑρμῆν"
+          ],
+          "displayTitle": "Εἲς Ἑρμῆν",
+          "titleStatus": "source heading",
+          "sourceLines": 12,
+          "maximumLineNumber": 12,
+          "firstLine": "1",
+          "lastLine": "12",
+          "editorial": [
+            {
+              "line": "4",
+              "kind": "choice",
+              "text": "Ἄτλαντος",
+              "original": "Ατλαντος"
+            },
+            {
+              "line": "12",
+              "kind": "surplus",
+              "text": "χαῖρ’. Ἑρμῆ χαριδῶτα, διάκτορε, δῶτορ ἐάων.",
+              "reason": "alternative to ll. 10-11"
+            }
+          ],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 19,
+          "id": "urn:cts:greekLit:tlg0013.tlg019.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-019.xml",
+          "sha256": "7009b9b7e6d8a5c63eebd067da69a07a89ec2fe65f9f06a3f2211d06de1a3977",
+          "upstreamPath": "data/tlg0013/tlg019/tlg0013.tlg019.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg019/tlg0013.tlg019.perseus-grc2.xml",
+          "title": "Hymn 19 to Pan",
+          "greekTitles": [
+            "Εἲς Πᾶνα"
+          ],
+          "displayTitle": "Εἲς Πᾶνα",
+          "titleStatus": "source heading",
+          "sourceLines": 49,
+          "maximumLineNumber": 49,
+          "firstLine": "1",
+          "lastLine": "49",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 20,
+          "id": "urn:cts:greekLit:tlg0013.tlg020.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-020.xml",
+          "sha256": "092d7b91bff0658fc26c0540edfe7260aefcb71bd19a32048bb98927a426cdc0",
+          "upstreamPath": "data/tlg0013/tlg020/tlg0013.tlg020.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg020/tlg0013.tlg020.perseus-grc2.xml",
+          "title": "Hymn 20 To Hephaestus",
+          "greekTitles": [
+            "Εἲς Ἥφαιστον"
+          ],
+          "displayTitle": "Εἲς Ἥφαιστον",
+          "titleStatus": "source heading",
+          "sourceLines": 8,
+          "maximumLineNumber": 8,
+          "firstLine": "1",
+          "lastLine": "8",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 21,
+          "id": "urn:cts:greekLit:tlg0013.tlg021.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-021.xml",
+          "sha256": "699c6846718929dadec7ac66ee18e3c7d7d0ee10f2688bb4d2636419335ee9ac",
+          "upstreamPath": "data/tlg0013/tlg021/tlg0013.tlg021.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg021/tlg0013.tlg021.perseus-grc2.xml",
+          "title": "Hymn 21 To Apollo",
+          "greekTitles": [
+            "Εἲς Ἀπόλλωνα"
+          ],
+          "displayTitle": "Εἲς Ἀπόλλωνα",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 22,
+          "id": "urn:cts:greekLit:tlg0013.tlg022.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-022.xml",
+          "sha256": "0006b1d123733b9a0e6bd9f88a8f78eff19520f8ab804c5e782121221326902b",
+          "upstreamPath": "data/tlg0013/tlg022/tlg0013.tlg022.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg022/tlg0013.tlg022.perseus-grc2.xml",
+          "title": "Hymn 22 To Poseidon",
+          "greekTitles": [
+            "Εἲς Ποσειδῶνα"
+          ],
+          "displayTitle": "Εἲς Ποσειδῶνα",
+          "titleStatus": "source heading",
+          "sourceLines": 7,
+          "maximumLineNumber": 7,
+          "firstLine": "1",
+          "lastLine": "7",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 23,
+          "id": "urn:cts:greekLit:tlg0013.tlg023.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-023.xml",
+          "sha256": "dff790ecacece7a834fc66de0350616eae0375c3c5c150b8411072d614ee61b5",
+          "upstreamPath": "data/tlg0013/tlg023/tlg0013.tlg023.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg023/tlg0013.tlg023.perseus-grc2.xml",
+          "title": "Hymn 23 to Zeus",
+          "greekTitles": [
+            "Εἲς Ὕπατον Κρονίδην"
+          ],
+          "displayTitle": "Εἲς Ὕπατον Κρονίδην",
+          "titleStatus": "source heading",
+          "sourceLines": 4,
+          "maximumLineNumber": 4,
+          "firstLine": "1",
+          "lastLine": "4",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 24,
+          "id": "urn:cts:greekLit:tlg0013.tlg024.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-024.xml",
+          "sha256": "8c37469d6c9c3632aa484a5e7baf3f82ffab7320face778507eb17c8bb0bdeda",
+          "upstreamPath": "data/tlg0013/tlg024/tlg0013.tlg024.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg024/tlg0013.tlg024.perseus-grc2.xml",
+          "title": "Hymn 24 To Hestia",
+          "greekTitles": [
+            "Εἲς Ἑστίαν"
+          ],
+          "displayTitle": "Εἲς Ἑστίαν",
+          "titleStatus": "source heading",
+          "sourceLines": 5,
+          "maximumLineNumber": 5,
+          "firstLine": "1",
+          "lastLine": "5",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 25,
+          "id": "urn:cts:greekLit:tlg0013.tlg025.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-025.xml",
+          "sha256": "0c16c78cdc886cdc4651644d0dea48aaf5a0de71353f8776c5f08a2a42c8795f",
+          "upstreamPath": "data/tlg0013/tlg025/tlg0013.tlg025.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg025/tlg0013.tlg025.perseus-grc2.xml",
+          "title": "Hymn 25 To the Muses and Apollo",
+          "greekTitles": [
+            "Εἲς Μούσας Καὶ Ἀπόλλωνα"
+          ],
+          "displayTitle": "Εἲς Μούσας Καὶ Ἀπόλλωνα",
+          "titleStatus": "source heading",
+          "sourceLines": 7,
+          "maximumLineNumber": 7,
+          "firstLine": "1",
+          "lastLine": "7",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 26,
+          "id": "urn:cts:greekLit:tlg0013.tlg026.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-026.xml",
+          "sha256": "5f1ebe0bfa49f3b15f7e6150bdc3762feb22ebd2125f9859f4e3c0aa8e09b110",
+          "upstreamPath": "data/tlg0013/tlg026/tlg0013.tlg026.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg026/tlg0013.tlg026.perseus-grc2.xml",
+          "title": "Hymn 26 To Dionysus",
+          "greekTitles": [
+            "Εἲς Διόνυσον"
+          ],
+          "displayTitle": "Εἲς Διόνυσον",
+          "titleStatus": "source heading",
+          "sourceLines": 13,
+          "maximumLineNumber": 13,
+          "firstLine": "1",
+          "lastLine": "13",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 27,
+          "id": "urn:cts:greekLit:tlg0013.tlg027.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-027.xml",
+          "sha256": "ccda3f93b7bad56e9ee6c7e301cdf80dd0ef226c30a9630244f211ca32437dd8",
+          "upstreamPath": "data/tlg0013/tlg027/tlg0013.tlg027.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg027/tlg0013.tlg027.perseus-grc2.xml",
+          "title": "Hymn 27 To Artemis",
+          "greekTitles": [
+            "Εἲς Ἄρτεμιν"
+          ],
+          "displayTitle": "Εἲς Ἄρτεμιν",
+          "titleStatus": "source heading",
+          "sourceLines": 22,
+          "maximumLineNumber": 22,
+          "firstLine": "1",
+          "lastLine": "22",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 28,
+          "id": "urn:cts:greekLit:tlg0013.tlg028.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-028.xml",
+          "sha256": "ed5be9e1a3acdda56f6988c36449ad540abe39ddd3954ad47315f955a5375125",
+          "upstreamPath": "data/tlg0013/tlg028/tlg0013.tlg028.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg028/tlg0013.tlg028.perseus-grc2.xml",
+          "title": "Hymn 28 To Athena ",
+          "greekTitles": [
+            "Εἲς Ἀθήναν"
+          ],
+          "displayTitle": "Εἲς Ἀθήναν",
+          "titleStatus": "source heading",
+          "sourceLines": 18,
+          "maximumLineNumber": 18,
+          "firstLine": "1",
+          "lastLine": "18",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 29,
+          "id": "urn:cts:greekLit:tlg0013.tlg029.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-029.xml",
+          "sha256": "5028eb74776148d35a05fbba5b60857830ed62a3ab9cc4cd9dd65226dc8b8dc4",
+          "upstreamPath": "data/tlg0013/tlg029/tlg0013.tlg029.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg029/tlg0013.tlg029.perseus-grc2.xml",
+          "title": "Hymn 29 To Hestia",
+          "greekTitles": [
+            "Εἲς Ἑστίαν"
+          ],
+          "displayTitle": "Εἲς Ἑστίαν",
+          "titleStatus": "source heading",
+          "sourceLines": 14,
+          "maximumLineNumber": 14,
+          "firstLine": "1",
+          "lastLine": "14",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 30,
+          "id": "urn:cts:greekLit:tlg0013.tlg030.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-030.xml",
+          "sha256": "2ff5ce7197cba4225d78f4111cc9215a2342d8914d89b2a3f10061e7d8ce33ab",
+          "upstreamPath": "data/tlg0013/tlg030/tlg0013.tlg030.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg030/tlg0013.tlg030.perseus-grc2.xml",
+          "title": "Hymn 30 To Earth",
+          "greekTitles": [
+            "Εἲς Γῆν Μητέρα Πάντων"
+          ],
+          "displayTitle": "Εἲς Γῆν Μητέρα Πάντων",
+          "titleStatus": "source heading",
+          "sourceLines": 19,
+          "maximumLineNumber": 19,
+          "firstLine": "1",
+          "lastLine": "19",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 31,
+          "id": "urn:cts:greekLit:tlg0013.tlg031.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-031.xml",
+          "sha256": "ce08f853138c64a50985ae6212eb020cdbed200c11c059b403dd0c3dcdbe3c0d",
+          "upstreamPath": "data/tlg0013/tlg031/tlg0013.tlg031.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg031/tlg0013.tlg031.perseus-grc2.xml",
+          "title": "Hymn 31 To Helios",
+          "greekTitles": [
+            "Εἲς Ἥλιον"
+          ],
+          "displayTitle": "Εἲς Ἥλιον",
+          "titleStatus": "source heading",
+          "sourceLines": 20,
+          "maximumLineNumber": 19,
+          "firstLine": "1",
+          "lastLine": "19",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 32,
+          "id": "urn:cts:greekLit:tlg0013.tlg032.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-032.xml",
+          "sha256": "f0f35b14fad419a9787af16e6c7a759dbe7524e7660918c73d19b4a967b343f1",
+          "upstreamPath": "data/tlg0013/tlg032/tlg0013.tlg032.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg032/tlg0013.tlg032.perseus-grc2.xml",
+          "title": "Hymn 32 To Selene",
+          "greekTitles": [
+            "Εἲς Σελήνην"
+          ],
+          "displayTitle": "Εἲς Σελήνην",
+          "titleStatus": "source heading",
+          "sourceLines": 20,
+          "maximumLineNumber": 20,
+          "firstLine": "1",
+          "lastLine": "20",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        },
+        {
+          "traditionalNumber": 33,
+          "id": "urn:cts:greekLit:tlg0013.tlg033.perseus-grc2",
+          "file": "packages/homer/sources/hymns/hymn-033.xml",
+          "sha256": "a21faf8aec46279fab0e8062a7ef620da6e221d5d665c530a630c27c66d0f678",
+          "upstreamPath": "data/tlg0013/tlg033/tlg0013.tlg033.perseus-grc2.xml",
+          "upstreamUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0013/tlg033/tlg0013.tlg033.perseus-grc2.xml",
+          "title": "Hymn 33 To the Dioscuri",
+          "greekTitles": [
+            "Εἲς Διοσκούρους"
+          ],
+          "displayTitle": "Εἲς Διοσκούρους",
+          "titleStatus": "source heading",
+          "sourceLines": 19,
+          "maximumLineNumber": 19,
+          "firstLine": "1",
+          "lastLine": "19",
+          "editorial": [],
+          "sections": [],
+          "authorship": "Anonymous; traditionally attributed to Homer, not asserted to be Homer’s work",
+          "chronology": "Composition date uncertain; no exact date assigned",
+          "verification": {
+            "sourceEditionLinesComplete": true,
+            "independentWitnessCollation": false,
+            "allSurvivingFragmentsVerified": null
+          },
+          "completenessNote": "Complete line sequence of the pinned 1914 edition; no claim to a new critical edition."
+        }
+      ]
+    }
+  ],
+  "releaseGate": {
+    "ready": false,
+    "blockers": [
+      "Hymn 1 follows the fragmentary 1914 edition (21 lines). Its source marks losses before lines 1 and 10. The later-published P.Gen. inv. 432r fragment is not included: a complete reuse-cleared diplomatic transcription has not been verified."
+    ]
+  }
+}
